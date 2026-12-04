@@ -1,0 +1,79 @@
+@import "tailwindcss";
+
+/* ── Sepia-Espresso Theme Tokens ─────────────────────────────────────────── */
+:root {
+  --bg:          #24201C; /* Main Page & Section Background */
+  --surface:     #2D2823; /* Elevated/Subtle Surface Tint */
+  --border:      #423B34; /* 1px Borders & Dividers */
+  --text:        #EDE6D8; /* Primary Text & Sharp CTA Buttons */
+  --text-muted:  #B3A898; /* Secondary Muted Text */
+  --parchment:   #EDE6D8;
+  --accent:      #EDE6D8;
+
+  /* Single modern sans-serif font */
+  --sans: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+
+  font-family: var(--sans);
+  font-size: 16px;
+  line-height: 1.6;
+  letter-spacing: -0.01em;
+  color-scheme: dark;
+  color: #EDE6D8;
+  background-color: #24201C;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+
+  @media (max-width: 1024px) {
+    font-size: 15px;
+  }
+}
+
+/* ── Base resets ─────────────────────────────────────────────────────────── */
+html {
+  background-color: #24201C;
+}
+
+body {
+  margin: 0;
+  background-color: #24201C;
+  color: #EDE6D8;
+  font-family: var(--sans);
+  overflow-x: hidden;
+}
+
+#root {
+  width: 100%;
+  min-height: 100svh;
+  background-color: #24201C;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--sans);
+  font-weight: 700;
+  color: #EDE6D8;
+  margin: 0;
+}
+
+p { margin: 0; }
+
+/* ── Shared utility classes ──────────────────────────────────────────────── */
+
+/* Section eyebrow / label — Inter medium/semibold, tight tracking, muted */
+.label-tag {
+  font-family: var(--sans);
+  font-size: 0.6875rem;   /* 11px */
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: #B3A898;
+}
+
+/* Numeric counter — Inter semibold, large, border-color tone */
+.num-label {
+  font-family: var(--sans);
+  font-size: 2rem;
+  font-weight: 600;
+  line-height: 1;
+  color: #423B34;
+  user-select: none;
+}
