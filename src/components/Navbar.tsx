@@ -6,7 +6,6 @@ const navLinks = [
   { label: "About", href: "#about" },
   { label: "Events", href: "#events" },
   { label: "Team", href: "#team" },
-  { label: "Join", href: "#join" },
 ];
 
 export default function Navbar() {
@@ -31,7 +30,7 @@ export default function Navbar() {
         : "bg-transparent"
         }`}
     >
-      <nav className="max-w-[1126px] mx-auto px-6 md:px-10 h-14 flex items-center justify-between">
+      <nav className="relative max-w-[1126px] mx-auto px-6 md:px-10 h-14 flex items-center justify-between">
         {/* Wordmark */}
         <a
           href="#"
@@ -50,8 +49,8 @@ export default function Navbar() {
           </span>
         </a>
 
-        {/* Desktop nav */}
-        <ul className="hidden md:flex items-center gap-8">
+        {/* Desktop nav — centered in the middle */}
+        <ul className="hidden md:flex items-center gap-8 md:absolute md:left-1/2 md:-translate-x-1/2">
           {navLinks.map((link) => (
             <li key={link.href}>
               <button
@@ -62,15 +61,17 @@ export default function Navbar() {
               </button>
             </li>
           ))}
-          <li>
-            <button
-              onClick={() => handleNav("#join")}
-              className="text-xs font-semibold px-4 py-2 border border-[#423B34] text-[#EDE6D8] hover:bg-[#EDE6D8] hover:text-[#24201C] hover:border-[#EDE6D8] transition-all duration-200 cursor-pointer"
-            >
-              Join Us
-            </button>
-          </li>
         </ul>
+
+        {/* Right CTA */}
+        <div className="hidden md:block">
+          <button
+            onClick={() => handleNav("#join")}
+            className="text-xs font-semibold px-4 py-2 border border-[#423B34] text-[#EDE6D8] hover:bg-[#EDE6D8] hover:text-[#24201C] hover:border-[#EDE6D8] transition-all duration-200 cursor-pointer"
+          >
+            Join Us
+          </button>
+        </div>
 
         {/* Mobile hamburger */}
         <button

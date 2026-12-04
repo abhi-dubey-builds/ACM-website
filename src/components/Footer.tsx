@@ -23,7 +23,6 @@ export default function Footer() {
               </span>
               <span className="w-px h-3 bg-[#423B34]" />
               <span className="text-xs font-semibold tracking-widest text-[#EDE6D8] uppercase">
-
               </span>
             </div>
             <p className="text-xs font-normal text-[#B3A898] leading-relaxed">

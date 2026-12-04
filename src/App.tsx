@@ -14,7 +14,7 @@ export default function App() {
       <Navbar />
       <main>
         <Hero />
-        <AtmosphericDivider quote="Constellations are not inherent to the sky — they are constructed between distant points to create continuity." />
+        <AtmosphericDivider />
         <PillarsSection />
         <EventsSection />
         <AtmosphericDivider quote="Inside the observatory: ideas form, dissolve, and assemble into lasting structures." />

@@ -1,10 +1,6 @@
-export default function AtmosphericDivider({
-  quote = "CONSTELLATIONS ARE NOT INHERENT TO THE SKY — THEY ARE CONSTRUCTED, DRAWN BETWEEN DISTANT POINTS TO CREATE CONTINUITY.",
-}: {
-  quote?: string;
-}) {
+export default function AtmosphericDivider({ quote }: { quote?: string }) {
   return (
-    <div className="relative w-full overflow-hidden border-y border-[#423B34] bg-[#24201C] py-12 md:py-16">
+    <div className="relative w-full overflow-hidden border-y border-[#423B34] bg-[#24201C] py-12 md:py-16 min-h-[104px] flex items-center">
       {/* Background celestial dust band */}
       <div
         className="absolute inset-0 opacity-25 pointer-events-none mix-blend-screen"
@@ -44,12 +40,13 @@ export default function AtmosphericDivider({
         </svg>
       </div>
 
-      <div className="relative max-w-[1126px] mx-auto px-6 md:px-10 text-center">
-        <p className="text-xs md:text-sm font-medium tracking-[0.16em] uppercase text-[#B3A898] max-w-3xl mx-auto leading-relaxed">
-          {quote}
-        </p>
-      </div>
+      {quote && (
+        <div className="relative max-w-[1126px] mx-auto px-6 md:px-10 text-center">
+          <p className="text-xs md:text-sm font-medium tracking-[0.16em] uppercase text-[#B3A898] max-w-3xl mx-auto leading-relaxed">
+            {quote}
+          </p>
+        </div>
+      )}
     </div>
   );
 }
-
